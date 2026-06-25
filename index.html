@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            min-height: 100vh;
+        }
+        
+        .sidebar {
+            width: 200px;
+            background-color: #202020;
+            color: white;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #FF0000;
+        }
+        
+        .nav-links {
+            list-style: none;
+            padding: 0;
+            width: 100%;
+        }
+        
+        .nav-links li {
+            padding: 15px 20px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .nav-links li:hover, .nav-links li.active {
+            background-color: #404040;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            display: block;
+        }
+        
+        .main-content {
+            flex: 1;
+            margin-left: 200px;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #333;
+        }
+        
+        .gallery {
+            display: flex;
+            justify-content: flex-start;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .video-item {
+            width: 300px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .video-item video {
+            width: 100%;
+            height: 169px;
+            object-fit: cover;
+        }
+        
+        .video-item a {
+            display: block;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">майтуб</div>
+        <ul class="nav-links">
+            <li class="active"><a href="#">🏠 Главная</a></li>
+            <li><a href="history.html">🕒 История просмотра</a></li>
+            <li><a href="#" onclick="alert('Функция в разработке')">🎯 Рекомендации</a></li>
+            <li><a href="#" onclick="alert('Функция в разработке')">🔔 Подписки</a></li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <h1>Видео галерея</h1>
+        <div class="gallery">
+            <div class="video-item">
+                <video muted loop>
+                    <source src="duckvo96_2026-03-22-21-42-19_1774204939743.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=1">иероглифы</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="minc_yy_2026-03-30-19-41-11_1774888871004.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=2">Евро</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="ya_lukina_2026-03-30-22-10-08_1774897808810.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=3">До слабоды доеду</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="oooRHJjA9knE30uvnBQzw7efUJgB8QbKD1EKPG.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=4">натали</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="Мужское Женское.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=5">Мужское Женское</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="тт.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=6">ТТ</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="6cdaed49621360e83f06ff4bdcaca50d (1).mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=7">видос</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="camax.creative_2026-06-25-17-57-16_1782399436467.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=8">дастер</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="gooldwinng_2026-06-18-00-20-36_1781731236735.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=9">Время и стекло</a>
+            </div>
+            <div class="video-item">
+                <video muted loop>
+                    <source src="patrick_star4847_2026-06-23-00-58-38_1782165518514.mp4" type="video/mp4">
+                </video>
+                <a href="video.html?video=10">эй толстый</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>

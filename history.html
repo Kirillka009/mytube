@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История просмотра</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .history-section {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .history-section h2 {
+            margin-top: 0;
+            color: #333;
+        }
+        .history-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .history-item {
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .history-item:hover {
+            background: #e9e9e9;
+        }
+        .history-item img {
+            width: 200px;
+            height: 113px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .history-item-info h4 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            color: #333;
+        }
+        .history-item-info p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: #666;
+        }
+        .clear-history-btn {
+            padding: 10px 20px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .clear-history-btn:hover {
+            background-color: #d32f2f;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="history-section">
+            <h2>История просмотра</h2>
+            <div class="history-list" id="historyList">
+            </div>
+            <button class="clear-history-btn" onclick="clearHistory()">🗑️ Очистить историю</button>
+        </div>
+    </div>
+    <script src="history.js"></script>
+</body>
+</html>
